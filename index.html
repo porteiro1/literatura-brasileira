@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Literatura Brasileira</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: #fafafa;
+            color: #2c2c2c;
+            line-height: 1.7;
+        }
+
+        nav {
+            background: #1a1a1a;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 2px solid #d4af37;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: color 0.3s;
+            font-weight: 300;
+        }
+
+        nav a:hover {
+            color: #d4af37;
+        }
+
+        header {
+            background: #1a1a1a;
+            color: #fff;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 300;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin-top: 0.5rem;
+            font-size: 0.95rem;
+            opacity: 0.8;
+            font-style: italic;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .period {
+            margin-bottom: 4rem;
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards;
+        }
+
+        .period:nth-child(1) { animation-delay: 0.1s; }
+        .period:nth-child(2) { animation-delay: 0.2s; }
+        .period:nth-child(3) { animation-delay: 0.3s; }
+        .period:nth-child(4) { animation-delay: 0.4s; }
+        .period:nth-child(5) { animation-delay: 0.5s; }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+
+        .period-header {
+            border-left: 4px solid #d4af37;
+            padding-left: 1.5rem;
+            margin-bottom: 2rem;
+            scroll-margin-top: 80px;
+        }
+
+        .period-title {
+            font-size: 1.8rem;
+            font-weight: 400;
+            margin-bottom: 0.3rem;
+        }
+
+        .period-years {
+            font-size: 0.9rem;
+            color: #666;
+            font-style: italic;
+        }
+
+        .author {
+            margin-bottom: 2.5rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .author:last-child {
+            border-bottom: none;
+        }
+
+        .author-name {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .author-life {
+            font-size: 0.85rem;
+            color: #888;
+            margin-bottom: 1rem;
+        }
+
+        .work-title {
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .work-description {
+            font-size: 0.95rem;
+            color: #444;
+            text-align: justify;
+        }
+
+
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+            .period-title {
+                font-size: 1.4rem;
+            }
+            nav ul {
+                gap: 1rem;
+            }
+            nav a {
+                font-size: 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>LITERATURA BRASILEIRA</h1>
+        <p>Uma jornada através dos movimentos literários</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#colonial">Colonial</a></li>
+            <li><a href="#barroco">Barroco</a></li>
+            <li><a href="#arcadismo">Arcadismo</a></li>
+            <li><a href="#romantismo">Romantismo</a></li>
+            <li><a href="#realismo">Realismo</a></li>
+            <li><a href="#simbolismo">Simbolismo</a></li>
+            <li><a href="#premodernismo">Pré-Modernismo</a></li>
+            <li><a href="#modernismo">Modernismo</a></li>
+            <li><a href="#contemporaneo">Contemporâneo</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="period" id="colonial">
+            <div class="period-header">
+                <h2 class="period-title">Colonial</h2>
+                <p class="period-years">século XVI – início do XVII</p>
+            </div>
+            <div class="author">
+                <div class="author-name">Bento Teixeira</div>
+                <div class="author-life">c. 1561–1600</div>
+                <div class="work-title">Prosopopéia (1601)</div>
+                <div class="work-description">
+                    Poema épico que exalta as virtudes do governador Jorge de Albuquerque Coelho. Inspirado em Os Lusíadas, utiliza linguagem rebuscada e referências mitológicas. A obra celebra a colonização portuguesa e marca o início do barroco no Brasil.
+                </div>
+            </div>
+        </div>
+
+        <div class="period" id="barroco">
+            <div class="period-header">
+                <h2 class="period-title">Barroco</h2>
+                <p class="period-years">1601–1768</p>
+            </div>
+            <div class="author">
+                <div class="author-name">Gregório de Matos</div>
+                <div class="author-life">1636–1696</div>
+                <div class="work-title">À Cidade da Bahia</div>
+                <div class="work-description">
+                    Embora não tenha livros publicados em vida, seus poemas satíricos são os mais conhecidos. Critica a corrupção, a decadência moral e os costumes da sociedade baiana do século XVII. Usa humor ácido, ironia e linguagem direta para denunciar injustiças e vícios sociais.
+                </div>
+            </div>
+        </div>
+
+        <div class="period" id="arcadismo">
+            <div class="period-header">
+                <h2 class="period-title">Arcadismo</h2>
+                <p class="period-years">1768–1808</p>
+            </div>
+            <div class="author">
+                <div class="author-name">Tomás Antônio Gonzaga</div>
+                <div class="author-life">1744–1810</div>
+                <div class="work-title">Marília de Dirceu (1792)</div>
+                <div class="work-description">
+                    Coletânea de liras em que o eu lírico, Dirceu, expressa seu amor idealizado por Marília. A obra reflete a estética árcade, com simplicidade, referências bucólicas e idealização amorosa. Também incorpora o sofrimento do autor quando preso no contexto da Inconfidência Mineira.
+                </div>
+            </div>
+        </div>
+
+        <div class="period" id="romantismo">
+            <div class="period-header">
+                <h2 class="period-title">Romantismo</h2>
+                <p class="period-years">1836–1880</p>
+            </div>
+            <div class="author">
+                <div class="author-name">José de Alencar</div>
+                <div class="author-life">1829–1877</div>
+                <div class="work-title">Iracema (1865)</div>
+                <div class="work-description">
+                    Romance indianista que narra o amor entre Iracema (índia tabajara) e Martim (colonizador português). A união simboliza o nascimento do povo brasileiro. A narrativa combina lirismo, descrição da natureza, mitologia indígena e alegoria sobre formação nacional.
+                </div>
+            </div>
+        </div>
+
+        <div class="period" id="realismo">
+            <div class="period-header">
+                <h2 class="period-title">Realismo</h2>
+                <p class="period-years">1881–1922</p>
+            </div>
+            <div class="author">
+                <div class="author-name">Machado de Assis</div>
+                <div class="author-life">1839–1908</div>
+                <div class="work-title">Dom Casmurro (1899)</div>
+                <div class="work-description">
+                    O narrador Bentinho conta sua vida, focando no relacionamento com Capitu. Movido por ciúmes, desconfia da suposta traição dela com seu amigo Escobar e questiona a paternidade de seu filho. A obra explora memória, subjetividade e ambiguidade, sem confirmar se o adultério ocorreu.
+                </div>
+            </div>
+        </div>
+
+        <div class="period">
+            <div class="period-header">
+                <h2 class="period-title">Simbolismo</h2>
+                <p class="period-years">1893–1922</p>
+            </div>
+            <div class="author">
+                <div class="author-name">Cruz e Souza</div>
+                <div class="author-life">1861–1898</div>
+                <div class="work-title">Broquéis (1893)</div>
+                <div class="work-description">
+                    Livro de poemas que representa o simbolismo brasileiro. As obras exploram temas espirituais, subjetivos e transcendentes, com linguagem musical e imagens sugestivas. A poesia de Broquéis reflete angústia, pureza, misticismo e forte sensibilidade estética.
+                </div>
+            </div>
+        </div>
+
+        <div class="period">
+            <div class="period-header">
+                <h2 class="period-title">Pré-Modernismo</h2>
+                <p class="period-years">1902–1922</p>
+            </div>
+            <div class="author">
+                <div class="author-name">Euclides da Cunha</div>
+                <div class="author-life">1866–1909</div>
+                <div class="work-title">Os Sertões (1902)</div>
+                <div class="work-description">
+                    Obra híbrida que mistura ciência, jornalismo e literatura. Analisa a Guerra de Canudos em três partes: "A Terra", "O Homem" e "A Luta". Descreve o sertão nordestino, a população sertaneja e o conflito sangrento. É crítica ao preconceito e à violência estatal.
+                </div>
+            </div>
+        </div>
+
+        <div class="period">
+            <div class="period-header">
+                <h2 class="period-title">Modernismo</h2>
+                <p class="period-years">1922–1945</p>
+            </div>
+            <div class="author">
+                <div class="author-name">Oswald de Andrade</div>
+                <div class="author-life">1890–1954</div>
+                <div class="work-title">Manifesto Antropófago (1928)</div>
+                <div class="work-description">
+                    Ensaio poético e revolucionário que propõe "devorar" influências estrangeiras para criar uma cultura brasileira original. Critica o colonialismo cultural e valoriza o indígena como símbolo de liberdade e resistência. Tornou-se o principal texto teórico do modernismo antropofágico.
+                </div>
+            </div>
+            <div class="author">
+                <div class="author-name">Carlos Drummond de Andrade</div>
+                <div class="author-life">1902–1987</div>
+                <div class="work-title">Alguma Poesia (1930)</div>
+                <div class="work-description">
+                    Primeiro livro de Drummond, apresenta poemas que refletem seu humor irônico, introspecção e estranhamento diante da vida moderna. Traz textos marcantes, como "No meio do caminho", que questiona a existência humana por meio de imagens simples e repetitivas.
+                </div>
+            </div>
+        </div>
+
+        <div class="period">
+            <div class="period-header">
+                <h2 class="period-title">Literatura Contemporânea</h2>
+                <p class="period-years">1945–presente</p>
+            </div>
+            <div class="author">
+                <div class="author-name">Clarice Lispector</div>
+                <div class="author-life">1920–1977</div>
+                <div class="work-title">A Hora da Estrela (1977)</div>
+                <div class="work-description">
+                    Romance que acompanha a vida de Macabéa, jovem nordestina pobre vivendo no Rio de Janeiro. A narrativa, conduzida pelo narrador Rodrigo S.M., explora a precariedade, a invisibilidade social e o sentido da existência. A obra combina crítica social e profundo mergulho psicológico.
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
